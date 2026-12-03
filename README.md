@@ -11,13 +11,14 @@ Realistic Trading Overhaul is a NeoForge mod by Reality Craft Interactive. Downl
 repository is where you get help, report problems and read the
 [wiki](https://github.com/Reality-Craft-Interactive/realistic-trading-overhaul-support/wiki).
 
-![The trading screen with a farmer: bread, pumpkin pie, apples and cookies to buy, a cart that sells wheat and buys bread and apples, the farmer on the right and your inventory below](assets/trading-screen.png)
+![The trading screen with a farmer: bread, pumpkin pie, apples and cookies to buy, with search, filter and view buttons above them, a cart that sells wheat and buys bread and apples, the farmer on the right and your inventory below](assets/trading-screen.png)
 
 ## Features
 
 - **Shopping cart.** Add as many trades as you want and trade them all with one click.
 - **Buy and Sell tabs.** One tab shows what the villager sells, the other what the villager buys from you.
 - **Sell and buy in one go.** What you sell pays for what you buy, so you only pay what is left over.
+- **Search and filter.** Type an item name, or hide offers that are sold out or that you can't afford. Show the offers as cards or as a compact list.
 - **Meet the trader.** See who you are trading with, their job and level, and how close they are to the next level.
 - **Villagers and wandering traders.** The screen opens for both.
 - **Trade editor for server admins.** Change what villagers and wandering traders offer, right in the game.
@@ -47,9 +48,9 @@ explains every field.
 
 ## Current release status
 
-The recommended build is **0.3.0**, for Minecraft 26.3 and NeoForge 26.3.0.84 or later. It redesigns
-the trading screen and replaces the 0.2.0-alpha.1 preview. The server and every player need the same
-version. Download it from
+The recommended build is **0.4.0**, for Minecraft 26.3 and NeoForge 26.3.0.84 or later. It adds
+offer filters and a list view, and the trading screen remembers your tab, filters and view. The
+server and every player need the same version. Download it from
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul). See the
 [release history](wiki/Release-History.md) for every published file.
 
