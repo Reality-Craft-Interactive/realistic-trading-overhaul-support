@@ -69,36 +69,46 @@ be changed or reset under **Mods**, **Realistic Trading Overhaul**, **Config**; 
 | Remove one unit | Right-click, or `−` on the cart line | Delete |
 | Remove the whole line | Shift + right-click | Shift + Delete |
 
-- A count never exceeds the offer's remaining stock (*No more in stock*).
-- A cart holds up to 128 lines (*The cart is full*).
-- When a price differs from the base price (demand, gossip, Hero of the Village), the cost tooltip
-  shows *Base price*.
+- A count never exceeds the offer's remaining stock, and a cart holds up to 128 lines. A click
+  that would go past either does nothing, and the narrator says *No more in stock* or *The cart is
+  full*.
+- Hover over an offer for its tooltip: what you give and get, uses left and the XP the trader
+  gains. When demand or a discount changes the price, the tooltip shows by how much, for example
+  *+1 demand* or *−1 discount*.
 
 ## Confirm
 
-*Net* adds up what you give and what you get for every unit in the cart, so what you sell pays for what you buy. Confirm is active only when the server would
-accept the cart. Otherwise hover over it or read the status line for the reason, such as
-*You cannot pay for this cart* followed by what is missing.
+*Net* adds up what you give and what you get for every unit in the cart, so what you sell pays for
+what you buy. Confirm is active only when the server would accept the cart. Otherwise hover over it
+for the reason, for example:
 
-Confirm buys everything at once. The server checks the cart again and trades each unit in order,
-exactly as vanilla would.
+- *Add offers to the cart first*
+- *A price changed. Accept it or remove the marked line*
+- *Only 3 left of Bread* or *Bread is sold out*
+- *You cannot pay for this cart*, followed by what is missing
+- *Put back the item you are carrying* (items on the cursor do not pay)
+
+Confirm trades everything at once. The server checks the cart again and trades each unit in order,
+exactly as vanilla would. The result is read out by the narrator:
 
 | Result | Cart afterwards |
 | --- | --- |
-| *Trade complete* | Emptied; the items are in your inventory |
+| *Trade complete* | Emptied, and the empty cart shows *Trade complete* for a few seconds. The items are in your inventory, or at your feet if it is full |
 | *Prices changed. Check the marked lines* | Kept; changed lines are marked |
 | *The merchant has run out of something in your cart* | Kept |
-| *You cannot pay for this cart* | Kept; the status line lists what is missing |
+| *You cannot pay for this cart* | Kept; hover over Confirm to see what is missing |
+| *The cart was not accepted* | Kept |
 | *The merchant is no longer trading with you* | The screen closes |
 
 After any failure nothing is traded and the cart is kept. Clear, or closing the screen, discards the
-cart.
+cart and you keep all your items.
 
 ## Changed prices
 
 Prices can change while the screen is open. Each line remembers the price at which you added it and
-is never changed silently: a changed line shows a `!` marker. Press it to accept the new price, or
-remove the line. Confirm stays inactive until every marked line is handled.
+is never changed silently: a changed line shows a `!` button, and its tooltip gives the new price.
+Press it to accept the new price, or remove the line. A line whose offer is gone can only be
+removed. Confirm stays inactive until every marked line is handled.
 
 ## Accessibility
 
