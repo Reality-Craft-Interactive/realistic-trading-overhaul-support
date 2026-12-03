@@ -18,7 +18,7 @@ traders draw, saved as a world datapack.
 ## What RTO does not change
 
 - Offers come from vanilla's trade pools, or from pools an operator changed with the editor.
-- There is no custom currency, village economy, list view, search or favourites.
+- There is no custom currency, village economy or favourites.
 - Without editor changes, the game plays exactly like vanilla apart from the cart screen.
 
 Official binaries are distributed only on CurseForge. This support project hosts no JARs and no mod
