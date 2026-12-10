@@ -21,7 +21,7 @@ repository is where you get help, report problems and read the
 - **Search and filter.** Type an item name, or hide offers that are sold out or that you can't afford. Show the offers as cards or as a compact list.
 - **Meet the trader.** See who you are trading with, their job and level, and how close they are to the next level.
 - **Villagers and wandering traders.** The screen opens for both.
-- **Trade editor for server admins.** Change what villagers and wandering traders offer, right in the game.
+- **Trade editor for server admins.** Change what villagers and wandering traders offer, right in the game, special trades included: enchanted books and gear, potions, suspicious stew, explorer maps and dyed items.
 
 Everything else stays like normal Minecraft. Prices, villager levels, your statistics and your
 advancements all work just as if you had made every trade by hand.
@@ -48,9 +48,10 @@ explains every field.
 
 ## Current release status
 
-The recommended build is **0.4.0**, for Minecraft 26.3 and NeoForge 26.3.0.84 or later. It adds
-offer filters and a list view, and the trading screen remembers your tab, filters and view. The
-server and every player need the same version. Download it from
+The recommended build is **0.5.0**, for Minecraft 26.3 and NeoForge 26.3.0.84 or later. Server
+admins can now edit special trades in the trade editor, and you choose which potion or other item
+pays when a trade accepts any of them. The trading protocol changed, so the server and every player
+must update to 0.5.0 together. Download it from
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul). See the
 [release history](wiki/Release-History.md) for every published file.
 
