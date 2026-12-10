@@ -6,6 +6,7 @@ under review is intentionally absent.
 <!-- release-table:start -->
 | Version | Channel | Minecraft | Published | CurseForge | SHA-256 |
 | --- | --- | --- | --- | --- | --- |
+| 0.5.0 | Stable | 26.3 | 2026-12-10 | [File 10203731](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul/files/10203731) | `ea2d84545b7ac321e9af1494e2dae6eed4d6d208666bdda8fdcfbc4a58ccb219` |
 | 0.4.0 | Stable | 26.3 | 2026-12-03 | [File 10017066](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul/files/10017066) | `3ae7d935ddffaad42b7b58a9b71461fc3c8e03d6a10de2b8df59962a120475b9` |
 | 0.3.0 | Stable | 26.3 | 2026-11-26 | [File 9831442](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul/files/9831442) | `531cdfeb5f60f0a72beab72acbd88e5961e5eb68cb301edbfe6a0a4b6cdf777c` |
 | 0.2.0-alpha.1 | Alpha | 26.3 | 2026-11-22 | [File 9749535](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul/files/9749535) | `34a061f442f644f8151337bb720b3a631b16da08f302757478505acd2319c9e3` |
