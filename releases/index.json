@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "0.5.0",
+      "channel": "stable",
+      "minecraft": "26.3",
+      "loader": "NeoForge 26.3.0.84 or later",
+      "published": "2026-12-10",
+      "file": "rto-neoforge-26.3.0.84-mc26.3-0.5.0.jar",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul/files/10203731",
+      "sha256": "ea2d84545b7ac321e9af1494e2dae6eed4d6d208666bdda8fdcfbc4a58ccb219"
+    },
+    {
       "version": "0.4.0",
       "channel": "stable",
       "minecraft": "26.3",
