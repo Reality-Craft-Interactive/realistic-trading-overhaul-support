@@ -22,8 +22,8 @@ editor.
 
 ## Can I use it in a modpack?
 
-Yes, when the unmodified file is delivered through CurseForge's approved project dependency and
-distribution systems. See [Modpack permission](Modpack-Permission).
+Yes, when CurseForge or Modrinth delivers the unmodified file through its approved project dependency
+and distribution systems. See [Modpack permission](Modpack-Permission).
 
 ## Where is the source code?
 

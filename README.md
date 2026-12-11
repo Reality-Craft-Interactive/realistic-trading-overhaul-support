@@ -78,9 +78,9 @@ must update to 0.5.0 together. Download it from
 > This repository does **not** contain the mod's source code or downloadable JARs. Development is
 > private. Official binaries are distributed only through CurseForge.
 
-Realistic Trading Overhaul is All Rights Reserved under a custom license. Unmodified CurseForge
-modpack inclusion is allowed when CurseForge supplies the file through its approved dependency and
-distribution systems. See [LICENSE](LICENSE) and the [modpack policy](wiki/Modpack-Permission.md).
+Realistic Trading Overhaul is All Rights Reserved under a custom license. Unmodified CurseForge and
+Modrinth modpack inclusion is allowed when that platform supplies the file through its approved
+dependency and distribution systems. See [LICENSE](LICENSE) and the [modpack policy](wiki/Modpack-Permission.md).
 
 Pull requests containing mod code are not accepted here. Documentation corrections can be reported
 as issues.

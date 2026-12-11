@@ -1,13 +1,14 @@
 # Modpack permission
 
-You may include an unmodified Realistic Trading Overhaul file in a CurseForge modpack when
-CurseForge supplies it through the project's approved dependency and distribution systems.
+You may include an unmodified Realistic Trading Overhaul file in a CurseForge or Modrinth modpack
+when that platform supplies it from the project's official page through its approved dependency and
+distribution systems.
 
 ## Allowed
 
-- Add the RTO CurseForge project as a modpack dependency.
+- Add the RTO CurseForge or Modrinth project as a modpack dependency.
 - Configure RTO for the pack or server.
-- Link players to the official CurseForge project and this Wiki.
+- Link players to the official CurseForge or Modrinth project and this Wiki.
 
 ## Not allowed
 
