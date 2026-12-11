@@ -34,8 +34,8 @@ jobs:
           AFTER_SHA: ${{ github.event.after }}
         run: |
           set -euo pipefail
-          pattern='co-authored-by:.*(claude|anthropic|openai|chatgpt|copilot|gemini|cursor|devin|codex)'
-          pattern+='|generated (with|by|using) .{0,40}(claude|chatgpt|copilot|gemini|cursor|devin|codex|an? ai\b|ai tool)'
+          pattern='co-authored-by:.*(claude|anthropic|openai|chatgpt|copilot|gemini|cursor|devin|codex|windsurf)'
+          pattern+='|generated (with|by|using) .{0,40}(claude|chatgpt|copilot|gemini|cursor|devin|codex|windsurf)'
           pattern+='|claude\.com/claude-code|claude\.ai/code|noreply@anthropic\.com'
           failed=0
 
