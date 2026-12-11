@@ -32,8 +32,9 @@ body:
   - type: input
     id: neoforge-version
     attributes:
-      label: NeoForge version
-      placeholder: 26.3.0.84
+      label: Loader and version
+      description: NeoForge, Fabric Loader (with the Fabric API version), or Quilt Loader.
+      placeholder: NeoForge 26.3.0.84
     validations:
       required: true
   - type: dropdown

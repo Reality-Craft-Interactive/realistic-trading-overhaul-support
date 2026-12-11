@@ -3,12 +3,13 @@
 ## Supported environment
 
 Support covers the latest published Realistic Trading Overhaul build for the exact Minecraft and
-NeoForge lines listed in the [supported versions page](wiki/Supported-Versions.md).
+loader lines (NeoForge, Fabric, and Quilt with the Fabric build) listed in the
+[supported versions page](wiki/Supported-Versions.md).
 
 Before reporting:
 
 - reproduce problems on the newest RTO release;
-- install RTO on both the client and dedicated server;
+- install RTO on both the client and dedicated server, with the same loader on both;
 - remove unsupported coremods or binary patches before claiming an RTO incompatibility; and
 - keep the original crash report and `latest.log`.
 
