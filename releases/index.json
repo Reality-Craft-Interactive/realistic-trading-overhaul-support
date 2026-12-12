@@ -4,7 +4,7 @@
       "version": "0.6.0",
       "channel": "stable",
       "minecraft": "26.3",
-      "loader": "Fabric Loader 0.20.1 or later, with Fabric API and Forge Config API Port",
+      "loader": "Fabric Loader 0.19.5 or later, with Fabric API and Forge Config API Port",
       "published": "2026-12-12",
       "file": "rto-fabric-0.20.1-mc26.3-0.6.0.jar",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul/files/10247786",

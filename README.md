@@ -17,10 +17,12 @@ repository is where you get help, report problems and read the
 
 - **Shopping cart.** Add as many trades as you want and trade them all with one click.
 - **Buy and Sell tabs.** One tab shows what the villager sells, the other what the villager buys from you.
-- **Sell and buy in one go.** What you sell pays for what you buy, so you only pay what is left over.
+- **Sell and buy in one go.** What you sell pays for what you buy. The cart shows what you give, what you get and how many emeralds you end up with.
 - **Search and filter.** Type an item name, or hide offers that are sold out or that you can't afford. Show the offers as cards or as a compact list.
-- **Meet the trader.** See who you are trading with, their job and level, and how close they are to the next level.
-- **Villagers and wandering traders.** The screen opens for both.
+- **Meet the trader.** See who you are trading with, their job and level, and a bar that shows how close they are to the next level. The bar also shows how far your cart will take them.
+- **Works with the keyboard and the Narrator.**
+- **Villagers and wandering traders.** The screen opens for both, wherever the normal trading screen would open.
+- **NeoForge, Fabric and Quilt.** One file for NeoForge, and one file that works on both Fabric and Quilt.
 - **Trade editor for server admins.** Change what villagers and wandering traders offer, right in the game, special trades included: enchanted books and gear, potions, suspicious stew, explorer maps and dyed items.
 
 Everything else stays like normal Minecraft. Prices, villager levels, your statistics and your
@@ -48,11 +50,12 @@ explains every field.
 
 ## Current release status
 
-The recommended build is **0.5.0**, for Minecraft 26.3 and NeoForge 26.3.0.84 or later. Server
-admins can now edit special trades in the trade editor, and you choose which potion or other item
-pays when a trade accepts any of them. The trading protocol changed, so the server and every player
-must update to 0.5.0 together. Download it from
-[CurseForge](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul). See the
+The recommended build is **0.6.0**, for Minecraft 26.3. RTO now runs on Fabric, and on Quilt with
+the same Fabric file, as well as on NeoForge 26.3.0.84 or later. On Fabric and Quilt it also needs
+Fabric API and Forge Config API Port. Worlds and edited trades from 0.5.0 carry over; on NeoForge,
+update the server and every player together. Download it from
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul) or
+[Modrinth](https://modrinth.com/mod/kLwCf21s). See the
 [release history](wiki/Release-History.md) for every published file.
 
 ## Get help
