@@ -6,8 +6,9 @@
 trade it all with one click. Admins get a trade editor to change what villagers offer, right in the
 game.
 
-Realistic Trading Overhaul is a NeoForge mod by Reality Craft Interactive. Download it from
-[CurseForge](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul). This
+Realistic Trading Overhaul is a mod for NeoForge and Fabric (Quilt runs the Fabric build) by Reality
+Craft Interactive. Download it from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul) or [Modrinth](https://modrinth.com/mod/kLwCf21s). On
+Fabric and Quilt it also needs Fabric API and Forge Config API Port. This
 repository is where you get help, report problems and read the
 [wiki](https://github.com/Reality-Craft-Interactive/realistic-trading-overhaul-support/wiki).
 
@@ -79,7 +80,7 @@ update the server and every player together. Download it from
 ## Distribution
 
 > This repository does **not** contain the mod's source code or downloadable JARs. Development is
-> private. Official binaries are distributed only through CurseForge.
+> private. Official binaries are distributed only through CurseForge and Modrinth.
 
 Realistic Trading Overhaul is All Rights Reserved under a custom license. Unmodified CurseForge
 modpack inclusion is allowed when CurseForge supplies the file through its approved dependency and

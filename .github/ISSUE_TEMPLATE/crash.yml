@@ -18,7 +18,7 @@ body:
   - type: input
     id: versions
     attributes:
-      label: RTO / Minecraft / NeoForge versions
+      label: RTO / Minecraft / loader versions
       placeholder: RTO 0.1.0, Minecraft 26.3, NeoForge 26.3.0.84
     validations:
       required: true

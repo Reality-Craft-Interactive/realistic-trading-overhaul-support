@@ -21,5 +21,5 @@ traders draw, saved as a world datapack.
 - There is no custom currency, village economy or favourites.
 - Without editor changes, the game plays exactly like vanilla apart from the cart screen.
 
-Official binaries are distributed only on CurseForge. This support project hosts no JARs and no mod
+Official binaries are distributed only on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul) and [Modrinth](https://modrinth.com/mod/kLwCf21s). This support project hosts no JARs and no mod
 source code.
