@@ -6,6 +6,8 @@ under review is intentionally absent.
 <!-- release-table:start -->
 | Version | Channel | Minecraft | Loader | Published | CurseForge | Modrinth | SHA-256 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.7.0 | Stable | 26.3 | Fabric | 2026-12-20 | [File 10481470](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul/files/10481470) | [Version qOmVDpii](https://modrinth.com/mod/kLwCf21s/version/qOmVDpii) | `4a833187d7fd92c6be395d1b25d6ffd01d4116fa58a243c5f76866dfc1884e07` |
+| 0.7.0 | Stable | 26.3 | NeoForge | 2026-12-20 | [File 10481471](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul/files/10481471) | [Version 1WBfShsH](https://modrinth.com/mod/kLwCf21s/version/1WBfShsH) | `516f3eef11bd6c82249588522ccd5645877b9fb1a1d4d7bf79b786e91704cd5b` |
 | 0.6.0 | Stable | 26.3 | Fabric | 2026-12-12 | [File 10247786](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul/files/10247786) | [Version EPdVrs5r](https://modrinth.com/mod/kLwCf21s/version/EPdVrs5r) | `dd8e74c729c528450e7e4edfc48e40b1fbf73ece930ad8501e7cf8ba3dba1e39` |
 | 0.6.0 | Stable | 26.3 | NeoForge | 2026-12-12 | [File 10247785](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul/files/10247785) | [Version nyMNH9Fq](https://modrinth.com/mod/kLwCf21s/version/nyMNH9Fq) | `0c4efffd1de0c3f42b555d118ab14ed0ecc81c00830aaf2f0e5303f78705ef4b` |
 | 0.5.0 | Stable | 26.3 | NeoForge | 2026-12-10 | [File 10203731](https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul/files/10203731) | — | `ea2d84545b7ac321e9af1494e2dae6eed4d6d208666bdda8fdcfbc4a58ccb219` |

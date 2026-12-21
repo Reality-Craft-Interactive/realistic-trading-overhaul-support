@@ -1,6 +1,28 @@
 {
   "releases": [
     {
+      "version": "0.7.0",
+      "channel": "stable",
+      "minecraft": "26.3",
+      "loader": "Fabric Loader 0.19.5 or later, with Fabric API and Forge Config API Port",
+      "published": "2026-12-20",
+      "file": "rto-fabric-0.20.1-mc26.3-0.7.0.jar",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul/files/10481470",
+      "modrinth": "https://modrinth.com/mod/kLwCf21s/version/qOmVDpii",
+      "sha256": "4a833187d7fd92c6be395d1b25d6ffd01d4116fa58a243c5f76866dfc1884e07"
+    },
+    {
+      "version": "0.7.0",
+      "channel": "stable",
+      "minecraft": "26.3",
+      "loader": "NeoForge 26.3.0.84 or later",
+      "published": "2026-12-20",
+      "file": "rto-neoforge-26.3.0.84-mc26.3-0.7.0.jar",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/realistic-trading-overhaul/files/10481471",
+      "modrinth": "https://modrinth.com/mod/kLwCf21s/version/1WBfShsH",
+      "sha256": "516f3eef11bd6c82249588522ccd5645877b9fb1a1d4d7bf79b786e91704cd5b"
+    },
+    {
       "version": "0.6.0",
       "channel": "stable",
       "minecraft": "26.3",
